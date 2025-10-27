@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <title>lab1</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="header">
+  <h1>
+    Рябцева Вероника Александровна
+  </h1>
+  <h3>Группа: P3222</h3>
+  <h3>Номер варианта:467305</h3>
+</div>
+<div class="form-block">
+  <div class="graph">
+    <svg height="400" width="400" xmlns="http://www.w3.org/2000/svg">
+
+
+      <line x1="0" x2="400" y1="200" y2="200"></line>
+      <line x1="200" x2="200" y1="0" y2="400"></line>
+      <polygon class="arrow" points="200,0 194,8 206,8"></polygon>
+      <polygon class="arrow" points="400,200 392,206 392,196"></polygon>
+
+
+      <line x1="20" x2="20" y1="197" y2="203"></line>
+      <line x1="110" x2="110" y1="197" y2="203"></line>
+
+      <line x1="290" x2="290" y1="197" y2="203"></line>
+      <line x1="380" x2="380" y1="197" y2="203"></line>
+
+      <line x1="197" x2="203" y1="20" y2="20"></line>
+      <line x1="197" x2="203" y1="110" y2="110"></line>
+
+      <line x1="197" x2="203" y1="290" y2="290"></line>
+      <line x1="197" x2="203" y1="380" y2="380"></line>
+
+
+      <text x="205" y="110">R/2</text>
+      <text x="205" y="20">R</text>
+
+      <text x="20" y="195">-R</text>
+      <text x="90" y="195">-R/2</text>
+
+      <text x="290" y="195">R/2</text>
+      <text x="380" y="195">R</text>
+
+      <text x="205" y="290">-R/2</text>
+      <text x="205" y="380">-R</text>
+
+      <text x="205" y="10">Y</text>
+      <text x="390" y="195">X</text>
+
+
+      <rect class="figure" x="20" y="20" width="180" height="180"></rect>
+
+      <polygon class="figure" points="110,200 200,200 200,380"></polygon>
+      <path class="figure" d="M 200 110 A 90, 90 0, 0,1, 290, 200 Z"></path> 
+    </svg>
+  </div>
+
+  <form id="valForm">
+  <fieldset id="x_fieldset">
+    <legend>Выберите X:</legend>
+    <div class="radio-group">
+      <label><input type="radio" name="x" value="-2"> -2</label>
+      <label><input type="radio" name="x" value="-1.5"> -1.5</label>
+      <label><input type="radio" name="x" value="-1"> -1</label>
+      <label><input type="radio" name="x" value="-0.5"> -0.5</label>
+      <label><input type="radio" name="x" value="0"> 0</label>
+      <label><input type="radio" name="x" value="0.5"> 0.5</label>
+      <label><input type="radio" name="x" value="1"> 1</label>
+      <label><input type="radio" name="x" value="1.5"> 1.5</label>
+      <label><input type="radio" name="x" value="2"> 2</label>
+    </div>
+  </fieldset>
+
+
+  <label for="y-input">Введите Y (-3 ... 3):</label>
+  <input type="text" id="y-input" name="y" placeholder="-3 ... 3" maxlength="4">
+
+
+  <label>Выберите радиус R:</label>
+  <div class="radius-buttons">
+    <button type="button" class="radius-button" value="1">1</button>
+    <button type="button" class="radius-button" value="2">2</button>
+    <button type="button" class="radius-button" value="3">3</button>
+    <button type="button" class="radius-button" value="4">4</button>
+    <button type="button" class="radius-button" value="5">5</button>
+  </div>
+  <button type="submit" id="submit-button">Проверить</button>
+  </form>
+
+</div>
+<div class="table-block">
+  <table id="result_table" cellspacing="6" cellpadding="15">
+    <caption><b>Результаты</b></caption>
+    <tr>
+      <th>Координата X</th>
+      <th>Координата Y</th>
+      <th>Радиус R</th>
+      <th>Факт попадания в область</th>
+      <th>Текущее время</th>
+      <th>Время выполнения скрипта (ms)</th>
+    </tr>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
